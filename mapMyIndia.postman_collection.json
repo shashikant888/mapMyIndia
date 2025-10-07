@@ -1,0 +1,272 @@
+{
+	"info": {
+		"_postman_id": "69fcf7ab-4ccd-4254-ae7a-cec7f9bdc5f5",
+		"name": "mapMyIndia",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "23685139"
+	},
+	"item": [
+		{
+			"name": "location-from-ip",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{localhost3000}}/location-from-ip",
+					"host": [
+						"{{localhost3000}}"
+					],
+					"path": [
+						"location-from-ip"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "sample",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/location-from-ip",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"location-from-ip"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "682"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"2aa-UKK5uHt+PZQF1ji3YkIzHzruPAw\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 14:45:02 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"ip\": \"152.59.85.100\",\n    \"network\": \"152.59.80.0/20\",\n    \"version\": \"IPv4\",\n    \"city\": \"Chandigarh\",\n    \"region\": \"Chandigarh\",\n    \"region_code\": \"CH\",\n    \"country\": \"IN\",\n    \"country_name\": \"India\",\n    \"country_code\": \"IN\",\n    \"country_code_iso3\": \"IND\",\n    \"country_capital\": \"New Delhi\",\n    \"country_tld\": \".in\",\n    \"continent_code\": \"AS\",\n    \"in_eu\": false,\n    \"postal\": \"140603\",\n    \"latitude\": 30.7339,\n    \"longitude\": 76.7889,\n    \"timezone\": \"Asia/Kolkata\",\n    \"utc_offset\": \"+0530\",\n    \"country_calling_code\": \"+91\",\n    \"currency\": \"INR\",\n    \"currency_name\": \"Rupee\",\n    \"languages\": \"en-IN,hi,bn,te,mr,ta,ur,gu,kn,ml,or,pa,as,bh,sat,ks,ne,sd,kok,doi,mni,sit,sa,fr,lus,inc\",\n    \"country_area\": 3287590,\n    \"country_population\": 1352617328,\n    \"asn\": \"AS55836\",\n    \"org\": \"Reliance Jio Infocomm Limited\"\n}"
+				}
+			]
+		},
+		{
+			"name": "current-location",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"lat\": 30.7339,\r\n    \"lng\": 76.7889\r\n} ///The Excelsior - 30.70578496799606, 76.68497360977834",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localhost3000}}/current-location",
+					"host": [
+						"{{localhost3000}}"
+					],
+					"path": [
+						"current-location"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "sample",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"lat\": 30.7339,\r\n    \"lng\": 76.7889\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{localhost3000}}/current-location",
+							"host": [
+								"{{localhost3000}}"
+							],
+							"path": [
+								"current-location"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "791"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"317-i0jfZbCElBhddFmt5ok4sC/WLsI\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 14:50:39 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"lat\": 30.7339,\n    \"lng\": 76.7889,\n    \"address\": {\n        \"formattedAddress\": \"Unnamed Road, Sector 18, Chandigarh, Chandigarh. Pin-160018 (India)\",\n        \"house\": null,\n        \"street\": \"Unnamed Road\",\n        \"locality\": \"Sector 18\",\n        \"city\": \"Chandigarh\",\n        \"state\": \"Chandigarh\",\n        \"country\": \"India\",\n        \"pincode\": \"160018\",\n        \"landmark\": null,\n        \"raw\": {\n            \"responseCode\": 200,\n            \"version\": \"281.243\",\n            \"results\": [\n                {\n                    \"houseNumber\": \"\",\n                    \"houseName\": \"\",\n                    \"poi\": \"\",\n                    \"poi_dist\": \"\",\n                    \"street\": \"Unnamed Road\",\n                    \"street_dist\": \"52\",\n                    \"subSubLocality\": \"\",\n                    \"subLocality\": \"\",\n                    \"locality\": \"Sector 18\",\n                    \"village\": \"\",\n                    \"district\": \"Chandigarh District\",\n                    \"subDistrict\": \"Chandigarh\",\n                    \"city\": \"Chandigarh\",\n                    \"state\": \"Chandigarh\",\n                    \"pincode\": \"160018\",\n                    \"lat\": \"30.7339\",\n                    \"lng\": \"76.7889\",\n                    \"area\": \"India\",\n                    \"isRooftop\": false,\n                    \"formatted_address\": \"Unnamed Road, Sector 18, Chandigarh, Chandigarh. Pin-160018 (India)\"\n                }\n            ]\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "driving-distance",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"from\": {//30.71883139233753, 76.7063127694967\r\n        \"lat\": 30.71883139233753,\r\n        \"lng\": 76.7063127694967\r\n    },\r\n    \"to\": {//30.706212937772307, 76.6850267584892\r\n        \"lat\": 30.706212937772307,\r\n        \"lng\": 76.6850267584892\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localhost3000}}/driving-distance",
+					"host": [
+						"{{localhost3000}}"
+					],
+					"path": [
+						"driving-distance"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "sample(not working)",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"from\": {//30.71883139233753, 76.7063127694967\r\n        \"lat\": 30.71883139233753,\r\n        \"lng\": 76.7063127694967\r\n    },\r\n    \"to\": {//30.706212937772307, 76.6850267584892\r\n        \"lat\": 30.706212937772307,\r\n        \"lng\": 76.6850267584892\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{localhost3000}}/driving-distance",
+							"host": [
+								"{{localhost3000}}"
+							],
+							"path": [
+								"driving-distance"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "139"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"8b-KpfrixvdMT4qnrLJfIJA1arcHUs\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 16:39:42 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"raw\": {\n        \"Server\": \"DE-5400\",\n        \"version\": \"202404.221.5223\",\n        \"results\": {\n            \"distances\": [\n                [\n                    0,\n                    0\n                ]\n            ],\n            \"code\": \"Ok\",\n            \"durations\": [\n                [\n                    0,\n                    0\n                ]\n            ]\n        },\n        \"responseCode\": 200\n    }\n}"
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
